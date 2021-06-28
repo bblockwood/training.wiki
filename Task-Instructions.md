@@ -12,4 +12,3 @@ Please complete the following steps to better familiarize yourself with working 
 8. Merge `iss1` → `master`  
 9. Push the changes. 
 10. Write a summary comment and close the issue. 
-
