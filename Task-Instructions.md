@@ -5,7 +5,7 @@ Please complete the following steps to better familiarize yourself with working 
 3. Go to Settings → Manage Access and invite the person who will be reviewing your task as a collaborator.
 2. Clone the repository to your computer. Take a look at the files in the repository, particularly the do file.
 3. Create an issue to do a task of your own design, e.g., implement a change in the regression specifications. (Note: This task does not need to be very complex or difficult.) Tag the person who will be reviewing your task in the issue description.
-4. Create a branch called `iss1` and implement the necessary changes for completing your task on the brach. 
+4. Create a branch called `iss1` and implement the necessary changes for completing your task on the branch. 
 5. Commit your changes. Tag the relevant issue in the commit message. 
 6. Push your commit. 
 7. Merge `master` → `iss1`. 
