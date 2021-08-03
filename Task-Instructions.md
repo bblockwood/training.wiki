@@ -6,10 +6,10 @@ Please complete the following steps to better familiarize yourself with working 
 2. Clone the repository to your computer. Take a look at the files in the repository, particularly the do file.
 3. Create an issue to complete the task described in the bullet below and tag the person who will be reviewing your task in the issue description.
    - Rather than including car type (i.e., Foreign vs. Domestic) fixed effects in column 1 of the regression table, include automaker (e.g., Dodge, Toyota) fixed effects.
-4. Create a branch called `iss1` and implement the necessary changes for completing the task on the branch. 
+4. Create a branch called `iss1-brand-FEs` and implement the necessary changes for completing the task on the branch. 
 5. Commit your changes. Tag the relevant issue in the commit message. 
 6. Push your commit. 
-7. Merge `master` → `iss1`. 
-8. Merge `iss1` → `master`  
+7. Merge `master` → `iss1-brand-FEs`. 
+8. Merge `iss1-brand-FEs` → `master`  
 9. Push the changes. 
 10. Write a summary comment and close the issue. 
