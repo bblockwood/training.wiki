@@ -5,7 +5,7 @@ Please complete the following steps to better familiarize yourself with working 
 2. Go to Settings → General and check the "Issues" box under "Features." This will allow you to create issues on your forked repository.
 3. Go to Settings → Manage Access and invite the person who will be reviewing your task as a collaborator.
 2. Clone the repository to your computer. Take a look at the files in the repository, particularly the do file.
-3. Create an issue to complete the task described in the bullet below and tag the person who will be reviewing your task in the issue description.
+3. Create an issue to complete the task described in the bullet below. This is where you would tag the person who will be reviewing your task in the issue description.
    - Rather than including car type (i.e., Foreign vs. Domestic) fixed effects in column 1 of the regression table, include automaker (e.g., Dodge, Toyota) fixed effects.
 4. Create a branch called `iss1-brand-FEs` and implement the necessary changes for completing the task on the branch (do this in Sourcetree if you are using that to manage your Git repository). 
 5. Commit your changes. Tag the relevant issue in the commit message. 
